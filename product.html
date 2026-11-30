@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>همه محصولات | قهوه ریو</title>
+
+    <!-- استایل هدر و فوتر و استایل‌های سراسری خودتان -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- استایل همین صفحه (حتماً بعد از style.css) -->
+    <link rel="stylesheet" href="./product.css" />
+  </head>
+
+  <body>
+    <!-- ===================== HEADER ===================== -->
+    <header>
+      <div class="header-top">
+        <div class="container">
+          <div class="header-top-wrapper">
+            <span>
+              <input type="checkbox" name="menu-toggle" id="menu-toggle" />
+              <label for="menu-toggle" class="hamber-svg">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-menu-icon lucide-menu"
+                >
+                  <path d="M4 12h16"></path>
+                  <path d="M4 18h16"></path>
+                  <path d="M4 6h16"></path>
+                </svg>
+              </label>
+
+              <nav>
+                <label for="menu-toggle" class="close">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-x-icon lucide-x w-4 h-4 text-muted-foreground"
+                  >
+                    <path d="M18 6 6 18"></path>
+                    <path d="m6 6 12 12"></path>
+                  </svg>
+                </label>
+
+                <ul class="menu-hamber">
+                  <li><a href="" class="text-menu">کاپریو</a></li>
+                  <li><a href="" class="text-menu">بلاگ</a></li>
+                  <li><a href="" class="text-menu">سوالات متداول</a></li>
+                  <li><a href="" class="text-menu">درباره ما</a></li>
+                  <li><a href="" class="text-menu">همکاری با ما</a></li>
+                  <li><a href="" class="text-menu">تماس با ما</a></li>
+                  <li><a href="" class="text-menu">آدرس شعبه ها</a></li>
+                </ul>
+              </nav>
+            </span>
+            <a href="./index.html" class="img">
+              <img src="./imges/Icon-ccFsMGYk.svg" alt="" width="50px" />
+              <img
+                src="./imges/Title-DZf5N6QJ.svg"
+                alt=""
+                width="114px"
+                class="img-logo"
+              />
+            </a>
+            <form action="" class="search">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-search-icon lucide-search w-5 h-5 stroke-gray-400"
+              >
+                <path d="m21 21-4.34-4.34"></path>
+                <circle cx="11" cy="11" r="8"></circle>
+              </svg>
+              <input
+                type="text"
+                class="searchbox"
+                id="searchbox"
+                placeholder=" قهوه، اسپرسو، دم‌آوری , ..."
+              />
+              <div class="search-wrapper" id="search-wrapper">
+                <!-- <div class="product-info-wrapper"> -->
+                <!-- <div class="product-info">
+   <div class="product-img">                 <img src="./imges/porta.avif" alt="" class="img-search" /></div>
+                              <div class="product-info-text">
+                    <h4 class="product-title">قهوه ترک لایت 250 گرمی</h4>
+                    <span class="product-avalible"><span class="product-circle"></span>موجود</span>
+                  </div>
+                  </div>
+        
+                  <div class="product-price">
+                    <p class="cells-col-card-tittle">111500</p>
+                    <p class="cells-col-card-tittle-esprso">تومان</p>
+                  </div> -->
+                <!-- </div> -->
+              </div>
+            </form>
+            <div class="action">
+              <a href="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-user-icon lucide-user w-6 h-6"
+                >
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span class="hide"> ورود / ثبت نام</span>
+              </a>
+
+              <a href="" class="card">
+                <span class="ziro">۰</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-shopping-cart-icon lucide-shopping-cart top-3 right-5 w-5 h-5"
+                >
+                  <circle cx="8" cy="21" r="1"></circle>
+                  <circle cx="19" cy="21" r="1"></circle>
+                  <path
+                    d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"
+                  ></path>
+                </svg>
+
+                <span class="hide"> ۰ تومان</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header-bottom">
+        <div class="container">
+          <div class="header-bottom-wrapper">
+            <nav class="nav-menu">
+              <ul class="main-menu">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-menu-icon lucide-menu"
+                >
+                  <path d="M4 12h16"></path>
+                  <path d="M4 18h16"></path>
+                  <path d="M4 6h16"></path>
+                </svg>
+                <li class="sub">
+                  <a href="" class="main-menu-links">محصولات</a>
+                  <div class="sub-menu-wrapper">
+                    <div class="sub-menu">
+                      <section>
+                        <span>
+                          <span class="circle"></span>
+                          قهوه
+                        </span>
+                        <ul class="sub-menu-links">
+                          <li>
+                            <a href="" class="sub-menu-links-coffe">قهوه ترک</a>
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >قهوه اسپرسو</a
+                            >
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe">قهوه دمی</a>
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >قهوه فوری</a
+                            >
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >قهوه هورکا(هتل-رستوران-کافه)</a
+                            >
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >قهوه عربیکا</a
+                            >
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >قهوه رو بوستا</a
+                            >
+                          </li>
+                        </ul>
+                      </section>
+                      <section>
+                        <span>
+                          <span class="circle"></span>
+                          ابزار های تهیه قهوه
+                        </span>
+                        <ul class="sub-menu-links">
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >دستگاه قهوه دمی</a
+                            >
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >اسپرسو ساز خانگی</a
+                            >
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe">فرنچ پرس</a>
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe">موکاپات</a>
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >لوازم جانبی قهوه</a
+                            >
+                          </li>
+                        </ul>
+                      </section>
+
+                      <section>
+                        <span>
+                          <span class="circle"></span>
+                          پودر های ترکیبی
+                        </span>
+                        <ul class="sub-menu-links">
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >کافی میکس</a
+                            >
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe">کافی میت</a>
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >هات چاکلت</a
+                            >
+                          </li>
+                          <li>
+                            <a href="" class="sub-menu-links-coffe"
+                              >چای ماسالا</a
+                            >
+                          </li>
+                        </ul>
+                      </section>
+                    </div>
+                  </div>
+                </li>
+                <li><a href="" class="main-menu-links">کاپریو</a></li>
+                <li><a href="" class="main-menu-links">بلاگ</a></li>
+                <li><a href="" class="main-menu-links">سوالات متداول</a></li>
+                <li><a href="" class="main-menu-links">درباره ما</a></li>
+                <li><a href="" class="main-menu-links">همکاری باما</a></li>
+                <li><a href="" class="main-menu-links">تماس با ما</a></li>
+                <li><a href="" class="main-menu-links">آدرس شعبه ها</a></li>
+                <li><a href="" class="main-menu-links">طرز تهیه قهوه</a></li>
+              </ul>
+            </nav>
+            <div class="main-left">
+              <a  class="main-menu-left">
+                <span class="main-menu-left-number">۰۲۱-۵۸۶۲۶</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-phone-call-icon lucide-phone-call w-5 h-5"
+                >
+                  <path d="M13 2a9 9 0 0 1 9 9"></path>
+                  <path d="M13 6a5 5 0 0 1 5 5"></path>
+                  <path
+                    d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                  ></path>
+                </svg>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                            id="darkmode"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-moon-icon lucide-moon size-6 "
+                >
+                  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================== MAIN ===================== -->
+    <main class="products-page">
+      <div class="container">
+        <!-- مسیر صفحه -->
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+          <a href="">خانه</a>
+          <span aria-hidden="true">/</span>
+          <a href="">دسته‌بندی‌ها</a>
+          <span aria-hidden="true">/</span>
+          <h1 class="breadcrumb-current" aria-current="page">محصولات قهوه</h1>
+        </nav>
+
+        <!-- چک‌باکس باز و بسته شدن فیلتر در تبلت و موبایل (باید هم‌سطح .products-layout باشد) -->
+        <input type="checkbox" id="filter-toggle" class="sr-only" />
+
+        <div class="products-layout">
+          <!-- ============ سایدبار فیلتر ============ -->
+          <aside class="filters" aria-label="فیلتر محصولات">
+            <form class="filters-card" action="" method="get">
+              <h2 class="filters-title">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M10 5H3"></path>
+                  <path d="M12 19H3"></path>
+                  <path d="M14 3v4"></path>
+                  <path d="M16 17v4"></path>
+                  <path d="M21 12h-9"></path>
+                  <path d="M21 19h-5"></path>
+                  <path d="M21 5h-7"></path>
+                  <path d="M8 10v4"></path>
+                  <path d="M8 12H3"></path>
+                </svg>
+                فیلتر محصولات
+              </h2>
+
+              <!-- دسته‌بندی -->
+              <div class="filter-box">
+                <details class="filter-group" open>
+                  <summary>
+                    دسته‌بندی
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m18 15-6-6-6 6"></path>
+                    </svg>
+                  </summary>
+                  <div class="filter-options">
+                    <label class="check">
+                      <input
+                        type="checkbox"
+                        name="category"
+                        value="all"
+                        id="category-all"
+                      />
+                      <span class="check-box"></span>
+                      همه
+                    </label>
+                    <label class="check">
+                      <input
+                        type="checkbox"
+                        name="category"
+                        value="coffee"
+                        id="category-coffee"
+                      />
+                      <span class="check-box"></span>
+                      قهوه
+                    </label>
+                    <label class="check">
+                      <input
+                        type="checkbox"
+                        name="category"
+                        value="tools"
+                        id="category-tools"
+                      />
+                      <span class="check-box"></span>
+                      ابزار
+                    </label>
+                  </div>
+                </details>
+              </div>
+
+              <!-- فقط کالاهای موجود -->
+              <div class="filter-box">
+                <label class="check">
+                  <input
+                    type="checkbox"
+                    name="available"
+                    value="1"
+                    id="category-avalible"
+                  />
+                  <span class="check-box"></span>
+                  فقط کالاهای موجود
+                </label>
+              </div>
+
+              <!-- حداکثر قیمت -->
+              <div class="filter-box">
+                <details class="filter-group" open>
+                  <summary>
+                    حداکثر قیمت
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m18 15-6-6-6 6"></path>
+                    </svg>
+                  </summary>
+                  <div class="price-field">
+                    <input
+                      type="text"
+                      id="maxPrice"
+                      inputmode="numeric"
+                      name="max_price"
+                      aria-label="حداکثر قیمت به تومان"
+                    />
+                    <span>تومان</span>
+                  </div>
+                </details>
+              </div>
+
+              <!-- پاک کردن فیلترها -->
+              <button type="reset" class="btn-clear" id="btn-clear">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+                  ></path>
+                  <path d="M3 3v5h5"></path>
+                </svg>
+                پاک کردن فیلترها
+              </button>
+            </form>
+          </aside>
+
+          <!-- ============ لیست محصولات ============ -->
+          <section class="products-content" aria-label="لیست محصولات">
+            <div class="toolbar">
+              <p class="result-text" id="result-text">
+                تعداد نتایج:
+                <span class="result-count" id="result-count">۶ محصول</span>
+              </p>
+
+              <label for="filter-toggle" class="filter-btn">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M10 5H3"></path>
+                  <path d="M12 19H3"></path>
+                  <path d="M14 3v4"></path>
+                  <path d="M16 17v4"></path>
+                  <path d="M21 12h-9"></path>
+                  <path d="M21 19h-5"></path>
+                  <path d="M21 5h-7"></path>
+                  <path d="M8 10v4"></path>
+                  <path d="M8 12H3"></path>
+                </svg>
+                فیلترها
+              </label>
+
+              <div class="sort">
+                <label for="sort">مرتب‌سازی:</label>
+                <select id="sort" name="sort">
+                  <option value="all">همه</option>
+                  <option value="price-asc">ارزان‌ترین</option>
+                  <option value="price-desc">گران‌ترین</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="sells-col" id="sells-col">
+              <!-- <div class="sells-col-card">
+              <div class="sells-col-card-header">
+                <span class="shop-svg">
+                  <svg
+                    width="15"
+                    hight="15"
+                    fill=""
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M8 22C8.55228 22 9 21.5523 9 21C9 20.4477 8.55228 20 8 20C7.44772 20 7 20.4477 7 21C7 21.5523 7.44772 22 8 22Z"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    ></path>
+                    <path
+                      d="M19 22C19.5523 22 20 21.5523 20 21C20 20.4477 19.5523 20 19 20C18.4477 20 18 20.4477 18 21C18 21.5523 18.4477 22 19 22Z"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    ></path>
+                    <path
+                      d="M2.05029 2.05005H4.05029L6.71029 14.4701C6.80787 14.9249 7.06096 15.3316 7.426 15.6199C7.79104 15.9083 8.24519 16.0604 8.71029 16.0501H18.4902C18.9454 16.0494 19.3867 15.8934 19.7413 15.6079C20.0958 15.3225 20.3424 14.9246 20.4403 14.4801L22.0902 7.05005H21"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    ></path>
+                    <path
+                      d="M9 7H17M13 3V11"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    ></path></svg
+                ></span>
+                <picture>
+                  <img src="./imges/b1.webp" alt="" class="cells-card-img"
+                /></picture>
+              </div>
+
+              <h4 class="cells-col-card-lit">قهوه ترک لایت ۲۵۰ گرمی</h4>
+              <p class="cells-col-card-tittle-esprso">قهوه اسپرسو</p>
+
+              <div class="cells-col-header-price">
+                <span class="cells-col-card-tittle">۴۹۵,۰۰۰</span>
+                <p class="cells-col-card-tittle-esprso">تومان</p>
+              </div>
+            </div> -->
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <h3 class="footer-tittle">اطلاعات تماس</h3>
+            <p class="no-wrap">
+              تهران، چهارراه استانبول، جنب پاساژ گلشن، پلاک ۴۱۰
+            </p>
+            <div class="social">
+              <div class="social-item">
+                <h4>شماره تماس</h4>
+                <span class="social-item-number">۰۲۱-۵۸۶۲۶</span>
+              </div>
+              <div class="social-item">
+                <h4>ساعت کاری</h4>
+                <span class="social-item-number">۰۹:۰۰ الی ۲۰:۰۰</span>
+              </div>
+            </div>
+            <h3 class="email">ایمیل</h3>
+            <p class="emaill-footer">info@rio.coffee</p>
+          </div>
+
+          <div>
+            <h3 class="footer-tittle">صفحات</h3>
+            <div class="secend-info-about">
+              <a href="">کاپریو</a>
+              <a href="">درباره ما</a>
+              <a href="">بلاگ</a>
+              <a href="">تماس با ما</a>
+              <a href="">همکاری با ما</a>
+              <a href="">سوالات متداول</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="footer-tittle">لینک های مفید</h3>
+            <div class="secend-info-about">
+              <a href="">حریم خصوصی</a>
+              <a href="">قوانین و مقررات</a>
+              <a href="">روش های ارسال</a>
+              <a href="">اشتراک تجربه</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="footer-tittle">دسته بندی محصولات</h3>
+            <div class="secend-info-about">
+              <a href="">قهوه ترک</a>
+              <a href="">قهوه اسپرسو</a>
+              <a href="">قهوه دمی</a>
+              <a href="">قهوه فوری</a>
+              <a href="">قهوه هورکا</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="footer-tittle">حساب کاربری</h3>
+            <div class="secend-info-about">
+              <a href="">سفارشات من</a>
+              <a href="">درباره ما</a>
+              <a href="">اطلاعات حساب</a>
+              <a href="">آدرس ها</a>
+              <a href="">علاقه مندی ها</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-center">
+          <div class="footer-center-right">
+            <picture>
+              <a href="">
+                <img src="./imges/Icon-ccFsMGYk.svg" alt="" width="50px" />
+                <img src="./imges/Title-DZf5N6QJ.svg" alt="" width="114px" />
+              </a>
+            </picture>
+            <p>
+              ریو، نخستین تولیدکننده قهوه در ایران از سال ۱۳۱۱، با افتخار نزدیک
+              به یک قرن همراه شماست. با تهیه بهترین دانه‌های قهوه از سراسر جهان
+              و ارائه ابزارهای دم‌آوری حرفه‌ای، تجربه‌ای اصیل و لذت‌بخش از قهوه
+              را برای شما فراهم کرده‌ایم.
+            </p>
+          </div>
+          <div class="footer-center-left">
+            <a href=""><img src="./imges/logo.png" alt="" class="logo" /></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-bottom-right">
+            <a href="" class="bt-bottom">
+              بازگشت به بالا
+              <span class="svg-bottom"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-chevron-up-icon lucide-chevron-up w-3 h-3"
+                >
+                  <path d="m18 15-6-6-6 6"></path></svg
+              ></span>
+            </a>
+            <p class="text-bottom">
+              استفاده از مطالب این وب‌سایت فقط برای مقاصد غیر تجاری و با ذکر
+              منبع بلامانع است. کلیه حقوق این سایت متعلق به قهوه ریو است.
+            </p>
+          </div>
+          <div class="footer-bottom-left">
+            <div class="icon-row">
+              <a href="">
+                <svg
+                  width="24"
+                  class="svg-footer"
+                  viewBox="0 0 100 100"
+                  fill="#ccc"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M30.8276 2.71184C25.7736 2.95029 22.3222 3.75685 19.305 4.94245C16.1823 6.15941 13.5356 7.79246 10.9022 10.4354C8.26879 13.0783 6.64714 15.7269 5.43874 18.8543C4.26928 21.8782 3.47698 25.3324 3.25373 30.3892C3.03048 35.4461 2.98108 37.0716 3.00578 49.9707C3.03048 62.8698 3.08748 64.4868 3.33258 69.5541C3.57388 74.6071 4.37758 78.0576 5.56319 81.0757C6.78204 84.1984 8.41319 86.8441 11.0571 89.4785C13.7009 92.1129 16.3476 93.7307 19.4826 94.941C22.5036 96.1086 25.9588 96.9047 31.0147 97.126C36.0706 97.3474 37.698 97.3987 50.5933 97.374C63.4887 97.3493 65.1122 97.2923 70.1786 97.0519C75.245 96.8116 78.6773 96.0022 81.6964 94.8223C84.8191 93.6006 87.4668 91.9722 90.0992 89.3274C92.7317 86.6826 94.3524 84.0321 95.5598 80.9028C96.7302 77.8818 97.5254 74.4266 97.7448 69.3745C97.9662 64.3044 98.0184 62.6855 97.9937 49.7883C97.969 36.8911 97.9111 35.2742 97.6707 30.2087C97.4304 25.1433 96.6257 21.7034 95.4411 18.6833C94.2203 15.5606 92.5911 12.9168 89.9482 10.2805C87.3052 7.64426 84.6528 6.0245 81.5245 4.8199C78.5016 3.65045 75.0483 2.85339 69.9924 2.63489C64.9365 2.41639 63.3091 2.36034 50.409 2.38504C37.5089 2.40974 35.8939 2.46484 30.8276 2.71184ZM31.3824 88.5807C26.7511 88.3793 24.2364 87.6098 22.5606 86.9657C20.3414 86.1107 18.7606 85.0771 17.0905 83.4232C15.4204 81.7692 14.3944 80.1827 13.528 77.9683C12.8773 76.2924 12.0935 73.7806 11.8769 69.1494C11.6413 64.1438 11.5919 62.6409 11.5644 49.9593C11.5368 37.2777 11.5853 35.7767 11.8047 30.7692C12.0023 26.1418 12.7766 23.6243 13.4197 21.9494C14.2747 19.7274 15.3045 18.1494 16.9623 16.4802C18.62 14.8111 20.2018 13.7832 22.4181 12.9168C24.092 12.2632 26.6039 11.4861 31.2332 11.2657C36.2426 11.0282 37.7436 10.9807 50.4233 10.9531C63.103 10.9256 64.6078 10.9731 69.619 11.1935C74.2465 11.3949 76.765 12.1615 78.4379 12.8085C80.6581 13.6635 82.2379 14.6904 83.9071 16.351C85.5762 18.0116 86.6051 19.5877 87.4715 21.8088C88.1261 23.478 88.9032 25.9888 89.1217 30.621C89.3601 35.6304 89.4143 37.1324 89.4371 49.8111C89.4599 62.4898 89.4152 63.9956 89.1958 69.0012C88.9934 73.6324 88.2258 76.148 87.5808 77.8258C86.7258 80.044 85.695 81.6258 84.0363 83.294C82.3776 84.9622 80.7977 85.9901 78.5804 86.8565C76.9084 87.5091 74.3938 88.2881 69.7682 88.5085C64.7588 88.7441 63.2578 88.7935 50.5734 88.8211C37.8889 88.8486 36.3927 88.7973 31.3833 88.5807M70.1054 24.4926C70.1073 25.62 70.4435 26.7216 71.0715 27.6579C71.6995 28.5943 72.591 29.3234 73.6334 29.753C74.6758 30.1826 75.8221 30.2935 76.9275 30.0715C78.0329 29.8496 79.0476 29.3049 79.8434 28.5062C80.6391 27.7075 81.1801 26.6908 81.398 25.5846C81.6159 24.4784 81.5008 23.3325 81.0674 22.2917C80.634 21.2509 79.9016 20.362 78.9629 19.7375C78.0243 19.1129 76.9215 18.7808 75.7941 18.783C74.2827 18.7861 72.8343 19.3892 71.7676 20.4599C70.7008 21.5306 70.1029 22.9812 70.1054 24.4926ZM26.1108 49.927C26.1374 63.3981 37.0776 74.2936 50.5458 74.268C64.014 74.2423 74.9172 63.3031 74.8916 49.832C74.8659 36.361 63.9228 25.4625 50.4527 25.4891C36.9826 25.5157 26.0852 36.4579 26.1108 49.927ZM34.6665 49.9099C34.6603 46.7783 35.5829 43.7152 37.3176 41.1079C39.0523 38.5006 41.5211 36.4663 44.412 35.2622C47.3028 34.058 50.4858 33.7382 53.5585 34.343C56.6311 34.9479 59.4554 36.4503 61.6741 38.6603C63.8929 40.8703 65.4065 43.6886 66.0235 46.7588C66.6405 49.8291 66.3333 53.0133 65.1406 55.9089C63.9479 58.8045 61.9234 61.2814 59.323 63.0264C56.7226 64.7714 53.6632 65.7061 50.5316 65.7123C48.4522 65.7166 46.3923 65.3113 44.4696 64.5195C42.5469 63.7277 40.799 62.5648 39.3257 61.0974C37.8525 59.63 36.6827 57.8867 35.8833 55.9671C35.0839 54.0475 34.6704 51.9893 34.6665 49.9099Z"
+                  />
+                </svg>
+              </a>
+              <a href="">
+                <svg
+                  class="svg-footer"
+                  viewBox="0 0 100 100"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M83.9445 83.5261H69.8685V61.6996C69.8685 56.4948 69.7747 49.7947 62.5475 49.7947C55.2162 49.7947 54.0945 55.4655 54.0945 61.3206V83.5247H40.0184V38.6404H53.5314V44.7743H53.7206C55.073 42.4849 57.0271 40.6015 59.375 39.3247C61.7228 38.0479 64.3765 37.4256 67.0533 37.524C81.32 37.524 83.9504 46.8156 83.9504 58.9034L83.9445 83.5261ZM24.136 32.5051C22.5204 32.5053 20.941 32.0313 19.5976 31.1428C18.2541 30.2543 17.207 28.9913 16.5884 27.5135C15.9699 26.0357 15.8078 24.4095 16.1227 22.8405C16.4376 21.2715 17.2154 19.8303 18.3575 18.6989C19.4997 17.5676 20.9551 16.797 22.5396 16.4847C24.124 16.1723 25.7664 16.3322 27.2591 16.9441C28.7519 17.556 30.0278 18.5924 30.9256 19.9223C31.8234 21.2522 32.3028 22.8159 32.3031 24.4156C32.3033 25.4777 32.0921 26.5295 31.6818 27.5108C31.2715 28.4922 30.67 29.3839 29.9116 30.1351C29.1533 30.8863 28.2528 31.4822 27.2618 31.8888C26.2709 32.2955 25.2087 32.5049 24.136 32.5051ZM31.174 83.5261H17.0833V38.6404H31.174V83.5261ZM90.962 3.38605H10.0102C8.17279 3.36552 6.40226 4.0681 5.08778 5.33941C3.77331 6.61072 3.02242 8.34675 3 10.166V90.6531C3.02166 92.4732 3.7721 94.2104 5.08653 95.4831C6.40096 96.7557 8.17188 97.4597 10.0102 97.4403H90.962C92.8039 97.4632 94.5798 96.7612 95.8994 95.4886C97.219 94.216 97.9745 92.4768 98 90.6531V10.1602C97.9737 8.33733 97.2177 6.59933 95.8981 5.32805C94.5784 4.05677 92.803 3.3562 90.962 3.38024"
+                  />
+                </svg>
+              </a>
+              <a href="">
+                <svg
+                  class="svg-footer"
+                  viewBox="0 0 100 100"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M77.7791 7H92.2771L60.6104 43.4357L98 92.8434H68.6225L45.7309 62.8936L19.4056 92.8434H4.90763L38.8635 53.9277L3 7H33.1406L53.9337 34.4699L77.7791 7ZM72.6285 84.0683H80.6406L28.753 15.2028H19.9779L72.6285 84.0683Z"
+                  />
+                </svg>
+              </a>
+            </div>
+            <div class="powered-row">
+              <a href="" class="binacity-link">
+                <svg
+                  width="17"
+                  height="18"
+                  viewBox="0 0 17 18"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9.45226 16.549C5.92607 16.935 3.12198 13.3366 3.93975 9.84203C4.57199 7.14014 6.34348 5.55376 9.17798 5.15101C11.7149 4.79051 14.0938 5.93605 15.3275 8.11255C16.669 10.479 16.4926 13.1302 14.8583 15.1653C13.1007 17.3538 9.55639 18.5913 7.19951 17.6673C8.04013 17.5916 8.67641 17.5859 9.29159 17.4697C11.4611 17.0601 13.3033 16.1139 14.0529 13.898C14.8202 11.6306 14.3983 9.47878 12.8568 7.63108C11.5674 6.08553 9.479 5.73293 7.52266 6.60779C5.47759 7.52238 4.2649 9.54007 4.51252 11.6163C4.8049 14.0675 6.09591 15.5838 8.47438 16.2691C8.72195 16.3403 8.96972 16.4109 9.45226 16.549Z"
+                    fill="black"
+                    fill-opacity="0.75"
+                  />
+                  <path
+                    d="M4.43923 0.5625C4.85989 1.02619 5.17263 1.37076 5.59132 1.83244C3.49993 3.73296 1.8146 5.85324 1.58916 8.77814C1.36482 11.688 2.30867 14.1618 4.46833 16.2885C2.69368 15.6927 1.14962 13.3607 0.731855 10.6153C0.132566 6.67943 1.26289 3.33898 4.43923 0.5625Z"
+                    fill="black"
+                    fill-opacity="0.75"
+                  />
+                  <path
+                    d="M4.7759 15.3603C1.37707 12.8715 1.4715 7.50789 4.64399 4.46094C4.93127 4.76327 5.2182 5.06517 5.61564 5.48367C2.71784 8.37526 2.32002 11.5988 4.7759 15.3603Z"
+                    fill="black"
+                    fill-opacity="0.75"
+                  />
+                  <path
+                    d="M9.36506 13.0438C10.2948 13.0438 11.0486 12.2902 11.0486 11.3605C11.0486 10.4309 10.2948 9.67725 9.36506 9.67725C8.43531 9.67725 7.68155 10.4309 7.68155 11.3605C7.68155 12.2902 8.43531 13.0438 9.36506 13.0438Z"
+                    fill="black"
+                    fill-opacity="0.75"
+                  />
+                </svg>
+                Binacity
+              </a>
+              <p class="powered">Powered by</p>
+            </div>
+          </div>
+        </div>
+        <div class="footer-end">
+          <a href="" class="link-footer">
+            <svg
+              class="home"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-house-icon lucide-house stroke-primary dark:stroke-alt size-4"
+            >
+              <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+              <path
+                d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+              ></path>
+            </svg>
+            <h5 class="text-footer home">خانه</h5>
+          </a>
+          <a href="" class="link-footer">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-layout-grid-icon lucide-layout-grid stroke-body size-4"
+            >
+              <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+              <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+              <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+              <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+            </svg>
+            <h5 class="text-footer">دسته بندی</h5>
+          </a>
+          <a href="" class="link-footer">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-user-icon lucide-user stroke-body size-4"
+            >
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <h5 class="text-footer">پروفایل من</h5>
+          </a>
+          <a href="" class="link-footer">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-shopping-cart-icon lucide-shopping-cart stroke-body size-4"
+            >
+              <circle cx="8" cy="21" r="1"></circle>
+              <circle cx="19" cy="21" r="1"></circle>
+              <path
+                d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"
+              ></path>
+            </svg>
+            <h5 class="text-footer">سبد خرید</h5>
+          </a>
+        </div>
+        <a href="" class="icon">
+          <svg
+            width="35"
+            height="42"
+            viewBox="0 0 35 42"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M35 17.6591C35.0023 14.2593 34.0306 10.9311 32.2018 8.07484C30.373 5.2186 27.7649 2.95588 24.6912 1.55879C21.6175 0.161696 18.2089 -0.31029 14.8755 0.199588C11.5421 0.709465 8.42573 2.1795 5.90111 4.43291C3.37649 6.68633 1.55114 9.62718 0.644541 12.9018C-0.262055 16.1765 -0.211289 19.6455 0.790733 22.8918C1.79276 26.138 3.70337 29.0233 6.29283 31.2006C8.88229 33.3779 12.0403 34.7546 15.3872 35.165V42L28.306 31.5217C28.4706 31.3872 28.6353 31.2543 28.8 31.1149L29.2594 30.7412H29.2067C31.0289 29.0929 32.4864 27.0761 33.4846 24.8221C34.4827 22.5682 34.999 20.1276 35 17.6591V17.6591ZM17.64 27.6127C16.3492 27.6153 15.0706 27.3606 13.8777 26.8633C12.6849 26.366 11.6012 25.6359 10.689 24.715L12.4264 22.963C13.8105 24.3547 15.6854 25.1362 17.64 25.1362C19.5946 25.1362 21.4694 24.3547 22.8536 22.963L24.5909 24.715C23.6787 25.6359 22.5951 26.366 21.4022 26.8633C20.2093 27.3606 18.9308 27.6153 17.64 27.6127V27.6127Z"
+              fill="white"
+            />
+          </svg>
+        </a>
+      </div>
+    </footer>
+    <script src="./product.js"></script>
+  </body>
+</html>

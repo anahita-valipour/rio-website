@@ -1,0 +1,916 @@
+/* =========================================================
+   product.css — صفحه همه محصولات
+   ترتیب لینک در HTML: style.css ← product.css
+   ========================================================= */
+
+.products-page {
+  --pp-gold: #b58a2e;
+  --pp-gold-dark: #98731f;
+  --pp-gold-soft: #fbf6e9;
+  --pp-bg: #f8f8f8;
+  --pp-card: #ffffff;
+  --pp-border: #ebebeb;
+  --pp-text: #1d1d1d;
+  --pp-muted: #6c6c6c;
+  --pp-green-bg: #e3f3e7;
+  --pp-green: #3b8c50;
+  --pp-gray-bg: #ececec;
+  --pp-gray: #7a7a7a;
+  --pp-radius: 12px;
+
+  background: var(--pp-bg);
+  color: var(--pp-text);
+  padding: 16px 0 56px;
+  margin-top: 135px;
+}
+
+.products-page *,
+.products-page *::before,
+.products-page *::after {
+  box-sizing: border-box;
+}
+
+.products-page ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--pp-muted);
+  margin-bottom: 20px;
+}
+
+.breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--pp-gold);
+}
+
+.breadcrumb-current {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 700;
+  color: var(--pp-text);
+}
+
+.products-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.filters {
+  position: sticky;
+  top: 16px;
+}
+
+.filters-card {
+  background: var(--pp-card);
+  border: 1px solid var(--pp-border);
+  border-radius: var(--pp-radius);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filters-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 4px 2px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.filters-title svg {
+  color: var(--pp-gold);
+}
+
+.filter-box {
+  border: 1px solid var(--pp-border);
+  border-radius: 10px;
+  padding: 14px;
+  background: #fff;
+}
+
+.filter-group summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.filter-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.filter-group summary svg {
+  color: var(--pp-muted);
+  transition: transform 0.25s ease;
+}
+
+.filter-group:not([open]) summary svg {
+  transform: rotate(180deg);
+}
+
+.filter-group summary:focus-visible,
+.btn-clear:focus-visible,
+.filter-btn:focus-visible,
+.btn-cart:focus-visible,
+.sort select:focus-visible,
+.price-field input:focus-visible {
+  outline: 2px solid var(--pp-gold);
+  outline-offset: 2px;
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+  padding-inline-start: 4px;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.check input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.check-box {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid #bdbdbd;
+  border-radius: 4px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+
+.check-box::after {
+  content: "";
+  width: 5px;
+  height: 10px;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: translateY(-1px) rotate(45deg);
+  opacity: 0;
+}
+
+.check input:checked + .check-box {
+  background: var(--pp-gold);
+  border-color: var(--pp-gold);
+}
+
+.check input:checked + .check-box::after {
+  opacity: 1;
+}
+
+.check input:focus-visible + .check-box {
+  outline: 2px solid var(--pp-gold);
+  outline-offset: 2px;
+}
+
+.price-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.price-field input {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  background: #fff;
+  color: var(--pp-text);
+  text-align: left;
+  direction: ltr;
+}
+
+.price-field span {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.btn-clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 44px;
+  background: #fff;
+  color: var(--pp-gold);
+  border: 1.5px solid var(--pp-gold);
+  border-radius: 10px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-clear:hover {
+  background: var(--pp-gold-soft);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  background: #f2f2f2;
+  border: 1px solid var(--pp-border);
+  border-radius: var(--pp-radius);
+}
+
+.result-text {
+  margin: 0;
+  font-size: 14px;
+  color: var(--pp-muted);
+}
+
+.result-count {
+  color: var(--pp-text);
+  font-weight: 700;
+}
+
+.sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--pp-muted);
+}
+
+.sort select {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 40px;
+  min-width: 150px;
+  padding: 0 14px 0 40px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%236c6c6c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>");
+  background-repeat: no-repeat;
+  background-position: left 14px center;
+  background-size: 16px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--pp-text);
+  text-align: right;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.sort select:hover {
+  border-color: var(--pp-gold);
+}
+
+.sort select option {
+  font: inherit;
+  padding: 8px 12px;
+}
+
+.filter-btn {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px;
+  background: #fff;
+  border: 1px solid var(--pp-gold);
+  color: var(--pp-gold);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 6px 6px 12px;
+  background: var(--pp-card);
+  border: 1px solid var(--pp-border);
+  border-radius: var(--pp-radius);
+  transition:
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.product-img {
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+  aspect-ratio: 4 / 3;
+  background: #eee;
+}
+
+.product-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 6px;
+}
+
+.product-name {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.product-name a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-name a:hover {
+  color: var(--pp-gold);
+}
+
+.badge {
+  align-self: flex-start;
+  padding: 2px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.badge--in {
+  background: var(--pp-green-bg);
+  color: var(--pp-green);
+}
+
+.badge--out {
+  background: var(--pp-gray-bg);
+  color: var(--pp-gray);
+}
+
+.product-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-cart {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--pp-gold);
+  color: #fff;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.btn-cart:hover {
+  background: var(--pp-gold-dark);
+  transform: scale(1.06);
+}
+
+.btn-cart:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.price {
+  font-size: 12px;
+  color: var(--pp-text);
+  white-space: nowrap;
+}
+
+.price strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ==================== ریسپانسیو ==================== */
+
+@media (max-width: 1199px) {
+  .products-layout {
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 18px;
+  }
+}
+
+@media (max-width: 991px) {
+  .products-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .filters {
+    display: none;
+    position: static;
+    order: -1;
+  }
+
+  #filter-toggle:checked ~ .products-layout .filters {
+    display: block;
+  }
+
+  .filter-btn {
+    display: inline-flex;
+  }
+
+  .filters-card {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filters-title,
+  .btn-clear {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 575px) {
+  .products-page {
+    padding: 12px 0 40px;
+  }
+
+  .filters-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .toolbar {
+    padding: 10px 12px;
+  }
+
+  .toolbar .result-text {
+    order: 3;
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .sort {
+    flex: 1;
+    justify-content: flex-end;
+  }
+
+  .sort label {
+    display: none;
+  }
+
+  .sort select {
+    width: 100%;
+    max-width: 180px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .product-card {
+    padding: 5px 5px 10px;
+  }
+
+  .product-name {
+    font-size: 13px;
+  }
+
+  .btn-cart {
+    width: 30px;
+    height: 30px;
+  }
+
+  .price strong {
+    font-size: 12px;
+  }
+
+  .price {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 359px) {
+  .product-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .products-page * {
+    transition: none !important;
+  }
+}
+
+/* اندازه وضعیت و فاصله عنوان، فقط در کارت‌های محصولات */
+
+#sells-col .product-avalible {
+  font-size: 11px;
+  line-height: 1.5;
+  padding: 2px 7px;
+  gap: 4px;
+}
+
+#sells-col .product-avalible .product-circle {
+  width: 5px;
+  height: 5px;
+  flex-shrink: 0;
+  transform: none;
+}
+
+#sells-col .cells-col-card-lit {
+  padding-bottom: 8px;
+}
+
+/* =========================================================
+   دارک مود
+   ========================================================= */
+
+body.darkmode {
+  background: #101622;
+  color: #f4f4f5;
+  color-scheme: dark;
+}
+
+body.darkmode .products-page {
+  --pp-gold: #c9aa63;
+  --pp-gold-dark: #b8954b;
+  --pp-gold-soft: #252319;
+  --pp-bg: #101622;
+  --pp-card: #020817;
+  --pp-border: #263041;
+  --pp-text: #f4f4f5;
+  --pp-muted: #9ca3af;
+  --pp-green-bg: #153529;
+  --pp-green: #86d6a4;
+  --pp-gray-bg: #232b39;
+  --pp-gray: #a6adba;
+
+  background: var(--pp-bg);
+  color: var(--pp-text);
+}
+
+/* هدر */
+
+body.darkmode header,
+body.darkmode .header-top,
+body.darkmode .header-bottom {
+  background: #020817;
+  color: #f4f4f5;
+}
+
+body.darkmode header {
+  border-color: #263041;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 20%);
+}
+
+body.darkmode header a,
+body.darkmode header button,
+body.darkmode header label,
+body.darkmode header p,
+body.darkmode header span {
+  color: #f4f4f5;
+}
+
+body.darkmode header a:hover,
+body.darkmode header button:hover {
+  color: #c9aa63;
+}
+
+body.darkmode header svg {
+  color: inherit;
+}
+
+body.darkmode #darkmode {
+  color: #f4f4f5;
+  background: transparent;
+}
+/* منوی محصولات*/
+/* منوی بازشوندهٔ محصولات در دارک مود */
+
+body.darkmode header .sub-menu-wrapper,
+body.darkmode header .sub-menu {
+  background: #020817;
+  border-color: #263041;
+}
+
+body.darkmode header .sub-menu-wrapper {
+  box-shadow: 0 12px 28px rgb(0 0 0 / 25%);
+}
+
+body.darkmode header .sub-menu section {
+  background: transparent;
+}
+
+body.darkmode header .sub-menu section > span {
+  color: #f4f4f5;
+}
+
+body.darkmode header .sub-menu .sub-menu-links-coffe {
+  color: #9ca3af;
+}
+
+body.darkmode header .sub-menu .sub-menu-links-coffe:hover {
+  color: #c9aa63;
+}
+
+body.darkmode header .sub-menu .circle {
+  background-color: #c9aa63;
+}
+/* جست‌وجوی هدر */
+
+body.darkmode header .search {
+  background: #111827;
+  border-color: transparent;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 3%);
+}
+
+body.darkmode header .search .searchbox {
+  background: transparent;
+  color: #f4f4f5;
+  caret-color: #f4f4f5;
+  border: 0;
+  box-shadow: none;
+}
+
+body.darkmode header .search .searchbox::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+body.darkmode header .search > svg {
+  color: #9ca3af;
+}
+
+/* سبد خرید هدر */
+
+body.darkmode header .action a.card {
+  border-color: #202a3b;
+}
+
+/* فیلترها و مرتب‌سازی */
+
+body.darkmode .filters-card,
+body.darkmode .filter-box,
+body.darkmode .toolbar {
+  background: var(--pp-card);
+  color: var(--pp-text);
+  border-color: var(--pp-border);
+}
+
+body.darkmode .filters-title,
+body.darkmode .filter-group summary,
+body.darkmode .check,
+body.darkmode .price-field span {
+  color: var(--pp-text);
+}
+
+body.darkmode .price-field input,
+body.darkmode .sort select {
+  background-color: #111827;
+  color: var(--pp-text);
+  border-color: var(--pp-border);
+}
+
+body.darkmode .price-field input::placeholder {
+  color: var(--pp-muted);
+}
+
+body.darkmode .sort select {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>");
+}
+
+body.darkmode .sort select option {
+  background: #111827;
+  color: var(--pp-text);
+}
+
+body.darkmode .sort select:hover {
+  border-color: var(--pp-gold);
+}
+
+body.darkmode .check-box {
+  background: #111827;
+  border-color: #596579;
+}
+
+body.darkmode .check input:checked + .check-box {
+  background: var(--pp-gold);
+  border-color: var(--pp-gold);
+}
+
+body.darkmode .check input:checked + .check-box::after {
+  border-color: #020817;
+}
+
+body.darkmode .btn-clear,
+body.darkmode .filter-btn {
+  background: var(--pp-card);
+  color: var(--pp-gold);
+  border-color: var(--pp-gold);
+}
+
+body.darkmode .btn-clear:hover,
+body.darkmode .filter-btn:hover {
+  background: var(--pp-gold-soft);
+}
+
+/* کارت محصولات */
+
+body.darkmode .product-card,
+body.darkmode .sells-col-card {
+  background: var(--pp-card);
+  color: var(--pp-text);
+  border-color: var(--pp-border);
+}
+
+body.darkmode .product-card:hover,
+body.darkmode .sells-col-card:hover {
+  box-shadow: 0 8px 24px rgb(0 0 0 / 25%);
+}
+
+body.darkmode .sells-col-card-header {
+  background: transparent;
+  border-color: var(--pp-border);
+}
+
+body.darkmode .product-img {
+  background: #fff;
+}
+
+body.darkmode .product-name,
+body.darkmode .product-name a,
+body.darkmode #sells-col .cells-col-card-lit,
+body.darkmode #sells-col .cells-col-card-tittle {
+  color: var(--pp-text);
+}
+
+body.darkmode .product-name a:hover {
+  color: var(--pp-gold);
+}
+
+body.darkmode #sells-col .cells-col-card-tittle-esprso {
+  color: var(--pp-muted);
+}
+
+body.darkmode .shop-svg {
+  background: #020817;
+  color: #f4f4f5;
+  border-color: #263041;
+}
+
+body.darkmode .shop-svg svg {
+  stroke: currentColor;
+}
+
+body.darkmode .btn-cart {
+  background: var(--pp-gold);
+  color: #020817;
+}
+
+body.darkmode .btn-cart:hover {
+  background: var(--pp-gold-dark);
+}
+
+/* =========================================================
+   فوتر در دارک مود
+   ========================================================= */
+
+body.darkmode .footer,
+body.darkmode .footer-top,
+body.darkmode .footer-center,
+body.darkmode .footer-bottom,
+body.darkmode .footer-end {
+  background: #020817;
+  color: #cbd5e1;
+  border-color: #263041;
+}
+
+body.darkmode .footer .footer-tittle,
+body.darkmode .footer .social-item h4,
+body.darkmode .footer .email {
+  color: #f4f4f5;
+}
+
+body.darkmode .footer .secend-info-about a,
+body.darkmode .footer .no-wrap,
+body.darkmode .footer .social-item-number,
+body.darkmode .footer .emaill-footer,
+body.darkmode .footer .footer-center-right p,
+body.darkmode .footer .link-footer {
+  color: #cbd5e1;
+}
+
+body.darkmode .footer .secend-info-about a:hover,
+body.darkmode .footer .link-footer:hover {
+  color: #c9aa63;
+}
+
+body.darkmode .footer .text-bottom,
+body.darkmode .footer .powered,
+body.darkmode .footer .binacity-link {
+  color: #8491a5;
+}
+
+/* قاب نماد اعتماد */
+
+body.darkmode .footer .logo {
+  border-color: #263041;
+}
+
+/* دکمه بازگشت به بالا */
+
+body.darkmode .footer .bt-bottom {
+  background: #f4f4f5;
+  color: #020817;
+  border-color: #f4f4f5;
+}
+
+body.darkmode .footer .svg-bottom {
+  background: #e5e7eb;
+  color: #020817;
+}
+
+/* آیکون‌های شبکه‌های اجتماعی */
+
+body.darkmode .footer .svg-footer {
+  fill: #6b7280;
+}
+
+body.darkmode .footer a:hover .svg-footer {
+  fill: #c9aa63;
+}
+
+body.darkmode .footer .binacity-link svg path {
+  fill: #8491a5;
+}

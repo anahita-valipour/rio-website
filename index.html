@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,9 +13,9 @@
         <div class="container">
           <div class="header-top-wrapper">
             <span>
-              <input type="checkbox" name="menu-toggle" id="menu-toggle">
+              <input type="checkbox" name="menu-toggle" id="menu-toggle" />
               <label for="menu-toggle" class="hamber-svg">
-                     <svg
+                <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"
                   height="24"
@@ -32,22 +32,35 @@
                   <path d="M4 6h16"></path>
                 </svg>
               </label>
-          
 
-              <nav >
-                                <label for="menu-toggle" class="close">
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x w-4 h-4 text-muted-foreground"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
-    </label>
-            
-       <ul class="menu-hamber">
-        <li><a href="" class="text-menu">کاپریو</a></li>
-        <li><a href="" class="text-menu" >بلاگ</a></li>
-        <li><a href="" class="text-menu">سوالات متداول</a></li>
-        <li><a href="" class="text-menu">درباره ما</a></li>
-        <li><a href="" class="text-menu">همکاری با ما</a></li>
-        <li><a href="" class="text-menu">تماس با ما</a></li>
-        <li><a href="" class="text-menu">آدرس شعبه ها</a></li>
-       </ul>
+              <nav>
+                <label for="menu-toggle" class="close">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-x-icon lucide-x w-4 h-4 text-muted-foreground"
+                  >
+                    <path d="M18 6 6 18"></path>
+                    <path d="m6 6 12 12"></path>
+                  </svg>
+                </label>
+
+                <ul class="menu-hamber">
+                  <li><a href="" class="text-menu">کاپریو</a></li>
+                  <li><a href="" class="text-menu">بلاگ</a></li>
+                  <li><a href="" class="text-menu">سوالات متداول</a></li>
+                  <li><a href="" class="text-menu">درباره ما</a></li>
+                  <li><a href="" class="text-menu">همکاری با ما</a></li>
+                  <li><a href="" class="text-menu">تماس با ما</a></li>
+                  <li><a href="" class="text-menu">آدرس شعبه ها</a></li>
+                </ul>
               </nav>
             </span>
             <a href="" class="img">
@@ -78,8 +91,25 @@
               <input
                 type="text"
                 class="searchbox"
+                id="searchbox"
                 placeholder=" قهوه، اسپرسو، دم‌آوری , ..."
               />
+              <div class="search-wrapper" id="search-wrapper">
+                <!-- <div class="product-info-wrapper"> -->
+                <!-- <div class="product-info">
+   <div class="product-img">                 <img src="./imges/porta.avif" alt="" class="img-search" /></div>
+                              <div class="product-info-text">
+                    <h4 class="product-title">قهوه ترک لایت 250 گرمی</h4>
+                    <span class="product-avalible"><span class="product-circle"></span>موجود</span>
+                  </div>
+                  </div>
+        
+                  <div class="product-price">
+                    <p class="cells-col-card-tittle">111500</p>
+                    <p class="cells-col-card-tittle-esprso">تومان</p>
+                  </div> -->
+                <!-- </div> -->
+              </div>
             </form>
             <div class="action">
               <a href="">
@@ -150,7 +180,7 @@
                   <path d="M4 6h16"></path>
                 </svg>
                 <li class="sub">
-                  <a href="" class="main-menu-links">محصولات</a>
+                  <a href="./product.html" class="main-menu-links">محصولات</a>
                   <div class="sub-menu-wrapper">
                     <div class="sub-menu">
                       <section>
@@ -262,7 +292,7 @@
               </ul>
             </nav>
             <div class="main-left">
-              <a href="" class="main-menu-left">
+              <a class="main-menu-left">
                 <span class="main-menu-left-number">۰۲۱-۵۸۶۲۶</span>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -288,6 +318,7 @@
                   height="24"
                   viewBox="0 0 24 24"
                   fill="none"
+                  id="darkmode"
                   stroke="currentColor"
                   stroke-width="2"
                   stroke-linecap="round"
@@ -301,6 +332,7 @@
           </div>
         </div>
       </div>
+
     </header>
     <!-- قسمت اصلی سایت  -->
     <main>
@@ -369,8 +401,8 @@
               </svg>
             </a>
           </div>
-          <div class="sells-col">
-            <div class="sells-col-card">
+          <div class="sells-col" id="sells-col">
+            <!-- <div class="sells-col-card">
               <div class="sells-col-card-header">
                 <span class="shop-svg">
                   <svg
@@ -417,8 +449,8 @@
                 <span class="cells-col-card-tittle">۴۹۵,۰۰۰</span>
                 <p class="cells-col-card-tittle-esprso">تومان</p>
               </div>
-            </div>
-            <div class="sells-col-card">
+            </div> -->
+            <!-- <div class="sells-col-card">
               <div class="sells-col-card-header">
                 <span class="shop-svg">
                   <svg
@@ -463,8 +495,8 @@
                 <span class="cells-col-card-tittle">۴۹۵,۰۰۰</span>
                 <p class="cells-col-card-tittle-esprso">تومان</p>
               </div>
-            </div>
-            <div class="sells-col-card">
+            </div> -->
+            <!-- <div class="sells-col-card">
               <div class="sells-col-card-header">
                 <span class="shop-svg">
                   <svg
@@ -509,8 +541,8 @@
                 <span class="cells-col-card-tittle">۴۹۵,۰۰۰</span>
                 <p class="cells-col-card-tittle-esprso">تومان</p>
               </div>
-            </div>
-            <div class="sells-col-card">
+            </div> -->
+            <!-- <div class="sells-col-card">
               <div class="sells-col-card-header">
                 <span class="shop-svg">
                   <svg
@@ -555,7 +587,7 @@
                 <span class="cells-col-card-tittle">۴۹۵,۰۰۰</span>
                 <p class="cells-col-card-tittle-esprso">تومان</p>
               </div>
-            </div>
+            </div> -->
           </div>
         </div>
       </section>
@@ -1964,5 +1996,6 @@
         </a>
       </div>
     </footer>
+    <script src="./app.js"></script>
   </body>
 </html>
