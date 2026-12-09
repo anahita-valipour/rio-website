@@ -27,7 +27,7 @@ const products = [
     id: 4,
     category: "ابزار",
 
-    img: "./imges/picher.avif",
+    img: "./imges/42539ef4-f344-4c4f-b1fb-d829665f846a_R.webp",
     isAvalible: true,
     name: "پیچر 350 میل بدون درجه استیل دسته دار دماغه رنگ مشکی مات",
     price: 1134000,
@@ -36,7 +36,7 @@ const products = [
     id: 5,
     category: "ابزار",
 
-    img: "./imges/phsion.avif",
+    img: "./imges/f2532f02-b320-4f73-a0dc-add92b36670e_R.webp",
     isAvalible: true,
     name: "سایفون بلغاری 3 نفره",
     price: 1946000,
@@ -45,7 +45,7 @@ const products = [
     id: 6,
     category: "ابزار",
 
-    img: "./imges/porta.avif",
+    img: "./imges/b355473f-aa0c-4153-8644-d63aaaf815b1_R.webp",
     isAvalible: true,
     name: "پرتا",
     price: 1134000,
